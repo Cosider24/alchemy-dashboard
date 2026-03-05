@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧪 Лаборатория Алхимика</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/alchemy.css">
+    <script>
+    document.addEventListener('click', (e) => {
+        if (e.target.matches('[draggable="true"]')) {
+            e.preventDefault();
+        }
+    });
+</script>
+</head>
+<body>
+    <header class="laboratory-header">
+        <h1>⚗️ Лаборатория Алхимика ⚗️</h1>
+        <p class="subtitle">Scientia potentia est</p>
+        
+        <div class="alchemist-controls">
+            <div class="widget-buttons">
+                <button id="addElementBtn" class="alchemy-btn small">🧪 Добавить элементы</button>
+                <button id="addCauldronBtn" class="alchemy-btn small">⚗️ Добавить котел</button>
+                <button id="addGrimoireBtn" class="alchemy-btn small">📖 Добавить гримуар</button>
+            </div>
+            <div class="action-buttons">
+                <button id="resetBtn" class="alchemy-btn">🧹 Очистить лабораторию</button>
+                <span class="progress-display">Открыто элементов: <span id="progressCount">4</span>/<span id="totalCount">28</span></span>
+            </div>
+        </div>
+    </header>
+
+    <main id="dashboard" class="dashboard-grid"></main>
+
+    <footer class="laboratory-footer">
+        <div class="parchment">
+            <p>🔮 <strong>О лаборатории:</strong> Дашборд вдохновлен игрой Little Alchemy. Здесь ты, как настоящий алхимик, 
+            можешь смешивать элементы и открывать новые. Начни с четырех первоэлементов!</p>
+            <p>📜 <strong>Как пользоваться:</strong> Перетаскивай элементы из левого виджета в котел. 
+            Когда в котле будет два элемента, нажми "Смешать"</p>
+            <p>🧪 <strong>Автор:</strong> Студент группы 3-МД-21, Торхов Владислав</p>
+            <p class="small-note">* API не использовались — вся магия внутри кода ✨</p>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
