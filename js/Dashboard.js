@@ -3,7 +3,6 @@ import CauldronWidget from './CauldronWidget.js';
 import GrimoireWidget from './GrimoireWidget.js';
 import RecipeAPI from './RecipeAPI.js';
 import Notification from './Notification.js'; 
-import FactsWidget from './FactsWidget.js';
 import GoldWidget from './GoldWidget.js';
 
 export default class Dashboard {
@@ -161,13 +160,6 @@ export default class Dashboard {
                 });
                 break;
 
-            case 'facts':
-                widget = new FactsWidget({
-                    title: '📜 Шокирующие факты ',
-                    id: id
-                });
-                break;
-                
             case 'gold':
                 widget = new GoldWidget({
                     title: '💰 Философский камень',
