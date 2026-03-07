@@ -61,6 +61,27 @@ function setupWidgetButtons() {
         });
     }
 
+    const addFactsBtn = document.getElementById('addFactsBtn');
+    if (addFactsBtn) {
+        addFactsBtn.addEventListener('click', () => {
+            if (dashboard) {
+                dashboard.addWidget('facts');
+                Notification.success('📜 Виджет с фактами добавлен');
+            }
+        });
+    }
+
+
+    const addGoldBtn = document.getElementById('addGoldBtn');
+    if (addGoldBtn) {
+        addGoldBtn.addEventListener('click', () => {
+            if (dashboard) {
+                dashboard.addWidget('gold');
+                Notification.success('💰 Философский камень добавлен');
+            }
+        });
+    }
+
     const resetBtn = document.getElementById('resetBtn');
     if (resetBtn) {
         resetBtn.addEventListener('click', () => {

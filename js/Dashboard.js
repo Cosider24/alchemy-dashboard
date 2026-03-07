@@ -3,6 +3,8 @@ import CauldronWidget from './CauldronWidget.js';
 import GrimoireWidget from './GrimoireWidget.js';
 import RecipeAPI from './RecipeAPI.js';
 import Notification from './Notification.js'; 
+import FactsWidget from './FactsWidget.js';
+import GoldWidget from './GoldWidget.js';
 
 export default class Dashboard {
     constructor(containerId) {
@@ -158,7 +160,21 @@ export default class Dashboard {
                     discoveredElements: this.discoveredElements
                 });
                 break;
+
+            case 'facts':
+                widget = new FactsWidget({
+                    title: '📜 Шокирующие факты ',
+                    id: id
+                });
+                break;
                 
+            case 'gold':
+                widget = new GoldWidget({
+                    title: '💰 Философский камень',
+                    id: id
+                });
+                break;
+
             default:
                 console.error('Неизвестный тип виджета:', type);
                 return;

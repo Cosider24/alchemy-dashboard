@@ -346,3 +346,19 @@
     border-top: 1px dashed #7a5c3a;
     padding-top: 10px;
 }
+
+@keyframes glow {
+    0% { text-shadow: 0 0 5px #ffd700; }
+    50% { text-shadow: 0 0 20px #ffd700; }
+    100% { text-shadow: 0 0 5px #ffd700; }
+}
+
+.gold-price {
+    animation: glow 3s infinite;
+}
+
+#transmuteBtn:hover {
+    background: #6a4a2e !important;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #b88a4b;
+}
